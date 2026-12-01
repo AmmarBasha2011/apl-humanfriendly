@@ -1,0 +1,20 @@
+{
+  "name": "humanfriendly",
+  "package": "humanfriendly",
+  "version": "1.0.0",
+  "title": "مكتبة humanfriendly — تنسيق مقروء للبشر للغة APL",
+  "description": "تنسيق مقروء للبشر. كلمات عربية للغة APL تلف حزمة humanfriendly.",
+  "entry": "humanfriendly_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "humanfriendly"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "humanfriendly"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-humanfriendly"
+}
